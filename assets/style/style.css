@@ -29,6 +29,7 @@ img{
     display: flex;
     flex-direction: column;
     height: 145vh;
+    
 }
 .sidebar-logo h2 {
     margin-bottom: 24px;
@@ -67,6 +68,19 @@ img{
   background-color: #1E1E1E;
   padding: 12px;
   border-radius: 12px;
+}
+.nav-link {
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #FFFFFF;
+}
+
+.nav-link:active {
+  background-color: rgba(255, 255, 255, 0.12);
 }
 .app-layout {
   display: flex;

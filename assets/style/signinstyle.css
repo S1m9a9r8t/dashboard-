@@ -1,0 +1,169 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: 'Inter',sans-serif;
+    background-color: #111111;
+    color: #ffffff;
+    padding: 30px;
+   
+}
+
+a{
+    text-decoration: none;
+}
+.signin-page{
+    display: flex;
+    min-height: 100vh;
+   
+
+}
+.signin-image{
+    flex: 1;
+    background-image: url('../images/signin-office.jpg');
+    background-size: cover;
+    background-position: center;
+    margin-right: 16px;
+  
+}
+.signin-form-side {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+}
+.signin-form-box{
+    width: 100%;
+    max-width: 380px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.signin-form-box h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 24px;
+}
+
+.signin-form-box label {
+  font-size: 14px;
+  margin-top: 8px;
+}
+.signin-form-box input[type="email"],
+.signin-form-box input[type="password"] {
+  background-color: #1E1E1E;
+  border: 1px solid #94A3B8;
+  border-radius: 16px;
+  padding: 12px 16px;
+  color: #FFFFFF;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 0;
+}
+.btn-pill{
+    background: #3B82F6;
+    color:#FFFFFF;
+    border: none;
+    padding: 14px;
+    border-radius: 24px;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 16px;
+}
+.forgot-link {
+    color: #3B82F6;
+    font-size: 14px;
+    text-align: center;
+    margin-top: 12px;
+}
+.switch-auth {
+  text-align: center;
+  font-size: 14px;
+  color: #94A3B8;
+  margin-top: 16px;
+}
+
+.switch-auth a {
+  color: #3B82F6;
+}
+.mobile-topbar {
+    display: none;
+}
+@media (max-width: 768px) {
+
+  .mobile-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1E1E1E;
+    padding: 16px;
+  }
+
+  .hamburger-icon,
+  .grid-icon {
+    font-size: 20px;
+    position: relative;
+  }
+
+  .mobile-logo {
+    font-weight: 700;
+    font-size: 18px;
+    color: #FFFFFF;
+  }
+
+  .grid-icon .badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    width: 8px;
+    height: 8px;
+    background-color: #EF4444;
+    border-radius: 50%;
+  }
+
+  .signin-page {
+    flex-direction: column;
+    min-height: auto;
+  }
+
+  .signin-image {
+    height: 280px;
+    flex: none;
+    position: relative;
+  }
+
+  .signin-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+
+  .signin-form-side {
+    padding: 0 16px;
+    margin-top: -40px;
+    z-index: 1;
+  }
+
+  .signin-form-box {
+    background-color: #1E1E1E;
+    border-radius: 16px;
+    padding: 24px;
+    max-width: 100%;
+  }
+
+  .signin-form-box h1 {
+    font-size: 32px;
+  }
+
+}
